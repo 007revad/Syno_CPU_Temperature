@@ -55,6 +55,8 @@ Ext.define("SYNO.SDS.CPUTemp.MainWindow", {
             showHelp: false,
             width: 640,
             height: 480,
+            minWidth: 640,
+            minHeight: 480,
             html: this.buildHtml(),
             listeners: {
                 afterrender: {
